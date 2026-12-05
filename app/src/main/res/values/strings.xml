@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Auto Night Kamera</string>
+
+    <string name="perm_title">Kameraga ruxsat kerak</string>
+    <string name="perm_text">Ilova rasm va video olishi uchun kameraga ruxsat bering. Mikrofon ruxsati video ovozini yozish uchun kerak. Hammasi telefonda ishlaydi, internet ishlatilmaydi.</string>
+    <string name="perm_button">Ruxsat berish</string>
+
+    <string name="mode_photo">RASM</string>
+    <string name="mode_video">VIDEO</string>
+    <string name="auto_night">Auto Night</string>
+    <string name="torch_on">Fonar</string>
+    <string name="night_ext">Night</string>
+    <string name="flash">Vspishka</string>
+    <string name="settings">Sozlamalar</string>
+    <string name="close">Yopish</string>
+
+    <string name="set_auto_torch">Avtomatik fonar</string>
+    <string name="set_stab">Stabilizator (yengil)</string>
+    <string name="set_night_ext">Samsung Night rejimi (rasm)</string>
+    <string name="set_night_ext_na">Bu kamerada Night rejimi mavjud emas</string>
+    <string name="set_quality">Video sifati</string>
+    <string name="set_fps">Video kadr tezligi</string>
+    <string name="set_max_zoom">Maksimal zoom</string>
+
+    <string name="msg_saved">Saqlandi</string>
+    <string name="msg_save_error">Saqlashda xato</string>
+    <string name="msg_capture_error">Suratga olishda xato</string>
+    <string name="msg_camera_error">Kamerani ochib bo\'lmadi: %1$s</string>
+    <string name="msg_fps_fallback">60 FPS qo\'llab-quvvatlanmadi, 30 FPS ishlatilmoqda</string>
+    <string name="msg_ois_only">Bu rejimda faqat optik stabilizator (OIS) ishlaydi</string>
+    <string name="msg_hot">Telefon qizib ketdi — fonar va vspishka o\'chirildi</string>
+    <string name="msg_no_space">Xotirada joy kam qoldi</string>
+    <string name="msg_record_error">Video yozishda xato</string>
+    <string name="msg_busy">Ishlanmoqda…</string>
+</resources>

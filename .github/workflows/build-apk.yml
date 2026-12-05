@@ -1,0 +1,32 @@
+name: APK yig'ish
+
+on:
+  push:
+    branches: [ main, master ]
+  workflow_dispatch: {}
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Java 17
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+
+      - name: Android SDK
+        uses: android-actions/setup-android@v3
+
+      - name: APK yig'ish
+        run: |
+          chmod +x gradlew
+          ./gradlew assembleDebug --stacktrace
+
+      - name: APK faylini yuklash
+        uses: actions/upload-artifact@v4
+        with:
+          name: AutoNightCamera-apk
+          path: app/build/outputs/apk/debug/*.apk
